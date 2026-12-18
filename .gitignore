@@ -1,0 +1,7 @@
+/tmp/
+/output/
+/.vs/
+*.user
+*.exe
+*.jsonl
+__pycache__/
