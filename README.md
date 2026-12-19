@@ -1,5 +1,10 @@
 # OrbitCam 桌面宠物
 
+本项目由GPT-6.3-Astra完成
+
+![](https://w.saobby.com/w/as5njv02)
+
+
 OrbitCam 挂在 Windows 桌面上沿。Codex 开始工作时，红眼旁会出现生成速度和用量读数。任务结束 5 秒后，读数自动收起。
 
 ![OrbitCam 左右朝向及明暗背景下的投影效果](docs/preview.png)
